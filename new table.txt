@@ -1,0 +1,16 @@
+CREATE DATABASE IF NOT EXISTS studentdb;
+USE studentdb;
+
+CREATE TABLE IF NOT EXISTS student_feedback (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    student_name VARCHAR(50),
+    student_id VARCHAR(20),
+    semester VARCHAR(10),
+    department VARCHAR(50),
+    teacher_name VARCHAR(50),
+    subject VARCHAR(50),
+    review TEXT,
+    short_review VARCHAR(500),
+    sentiment VARCHAR(20),
+    sentiment_score FLOAT
+);
